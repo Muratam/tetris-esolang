@@ -1,7 +1,7 @@
 /*
- * Tetris Esolang — sagisawa のポータル（Muratam/sagisawa の portal/shared/styles/tokens.css）と同じ夜の計器盤。
+ * Tetris Esolang — 夜の計器盤のようなダークテーマ。
  * 暗い基調・細い罫線・アクセントは水面の青 1 色（いまいるタブ・押すボタン）。外部の CDN は使わない（アイコンはインラインの SVG）。
- * トークンの名前と値はポータルと同じ（使うものだけ。--accent-ink は Muratam/akochandaaaaaa と同じ）。色・面・線・文字はここの変数だけを使う。
+ * 色・面・線・文字はここの変数（トークン）だけを使う（--accent-ink は Muratam/akochandaaaaaa と同じ）。
  * 盤面（canvas）の色も、描くときにここの変数を読む（src/components/TryView.vue）。
  */
 :root {
@@ -83,7 +83,7 @@ code {
   height: 16px;
 }
 
-/* ---- パネル（ポータルの .block） ---- */
+/* ---- パネル ---- */
 .panel {
   min-width: 0;
   padding: 12px 16px 16px;
@@ -110,7 +110,7 @@ code {
   color: var(--ink-soft);
 }
 
-/* ---- ボタン（ポータルの .wi-btn と送信のボタン） ---- */
+/* ---- ボタン ---- */
 .btn {
   display: inline-flex;
   align-items: center;

@@ -1,5 +1,19 @@
 # Tetris Esolang
 
+テトリスのミノを並べて書く難解プログラミング言語（Tetris Esolang）の仕様と、ブラウザで 1 ステップずつ実行できる環境です。
+
+## Web 版
+
+https://sagisawa.0am.jp/tetris/ （ブラウザだけで動きます）
+
+```sh
+npm ci
+npm run dev      # 開発用のサーバー（http://localhost:5173/tetris/）
+npm run lint
+npm test         # 移す前の版の実行系の記録（test/golden.json）との照合
+npm run build    # dist/
+```
+
 ## BNF
 ```
 <program>    ::= <statements>
