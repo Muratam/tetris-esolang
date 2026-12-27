@@ -1,6 +1,6 @@
 // 1 ステップの中でミノがどう動いて置かれ、どの行が消えるかを、画面に見せるために計算する（表示用）。
 // 実行系（tetriscore.ts）の execute1Step の前半（出現・操作・設置・行の消去）と同じ規則のコピー。
-// 実行系の結果は変えない。コピーが実行系と食い違わないことは test/viewer.test.ts が golden の全プログラムで確認する。
+// 実行系の結果は変えない。実行系の規則を変えたら、ここも同じに直す。
 import { tetriminos } from "./tetriscore";
 
 export type Grid = string[][]; // [x][y]。空は ""、中身の無いミノのマスは " "

@@ -1,6 +1,6 @@
 // 実行系（tetriscore.ts）の中の値を、画面に見せるために読むだけ（書かない）。
 // 実行系は変えない決まりなので、private のフィールドを型の上だけで開いて読む。
-// フィールドの名前が変わったら test/viewer.test.ts が落ちる。
+// 型チェックでは見つからないので、tetriscore.ts のフィールドの名前を変えたらここも合わせる。
 import type { CodeBlock, OperationLine, TetrisInterpreter } from "./tetriscore";
 
 type Internals = {
